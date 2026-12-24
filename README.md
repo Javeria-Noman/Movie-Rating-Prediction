@@ -57,4 +57,4 @@ Open `movie_prediction.ipynb` and run the cells.
 Add your actual model performance and evaluation results here.
 
 ## 👩‍💻 Author
-Your Name
+ Name: Javeria Noman
